@@ -5,7 +5,7 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-django = "<3.0"
+django = "<5.0"
 django-oidc-provider = {editable = true, ref = "develop", git = "https://github.com/juanifioren/django-oidc-provider.git"}
 
 [dev-packages]
